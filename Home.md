@@ -5,6 +5,6 @@ Play [Last the Night]()
 ## Design Documents
 - [Game Background](https://github.com/colineckert/last-the-night/wiki/Game-Background)
 - [Functionality & MVP](https://github.com/colineckert/last-the-night/wiki/Functionality-&-MVP)
-- [Wireframes]()
+- [Wireframes](https://github.com/colineckert/last-the-night/wiki/Wireframes)
 - [Architecture and Technologies]()
 - [Implementation Timeline]()
