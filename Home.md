@@ -3,7 +3,7 @@ Welcome to the wiki for "Last the Night", a top-down shooter game where light is
 Play [Last the Night]()
 
 ## Design Documents
-- [Game Background]()
+- [Game Background](https://github.com/colineckert/last-the-night/wiki/Game-Background)
 - [Functionality & MVP]()
 - [Wireframes]()
 - [Architecture and Technologies]()
