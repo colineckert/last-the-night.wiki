@@ -1,4 +1,4 @@
-## Implementation TImeline
+## Implementation Timeline
 
 **Day 1:** Setup all necessary Node modules, including getting webpack up and running. Write a basic entry file and the bare bones of `main.js`, `player.js`, and `map.js`. Revisit the basics of HTML Canvas and how to draw simple objects for player and enemy characters.
 
