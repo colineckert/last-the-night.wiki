@@ -1,6 +1,6 @@
 ## Functionality & MVP
 
-In "Last the Night," players will be able to:
+In "Last the Night" players will be able to:
 - Navigate their player character using the WASD keys
 - Use their mouse to point their flashlight to navigate 
 - Left-click mouse to use Flashlight to deal damage to enemies
