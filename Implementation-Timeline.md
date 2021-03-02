@@ -15,10 +15,10 @@ Goals for the day:
 **Day 3:** Create the `light.js` module and damage logic. Build out functions for handling the battery life and light pulses for enemy damage. Incorporate the light logic into `enemy.js`. 
 
 Goals for the day:
-- Connect Player object with flashlight logic, and make controllable with player's mouse.
+- Connect the Player object with flashlight logic, and make it controllable with the player's mouse.
 - Have a functional grid on the HTML Baz frontend that correctly handles iterations from one generation of the game to the next
 
-**Day 4:** Finalize the controls for the user to interact with the game. Style the frontend, making it polished and professional, and add music. 
+**Day 4:** Finalize the controls for the user to interact with the game. Style the frontend, include social links and add music with controls, and finish the production README. 
 
 Goals for the day:
 - Fine-tune player and enemy movement 
