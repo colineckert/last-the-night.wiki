@@ -1,4 +1,5 @@
-"Last the Night" consists of a single screen with a game board, game controls, and nav links to the Github, my LinkedIn, and the About modal. Game controls will include Start, Stop, and Reset buttons as well as a slider to control the speed. On the left, three clickable shapes will be used to toggle between the types of grids available. On the right, there will be three (or more) clickable gradient-filled rectangles used to toggle between color schemes (see Bonus Features). Additionally, a drop-down will be added to the Controls to toggle between different rule sets (again, see Bonus Features).
+## Wireframes
+"Last the Night" consists of a single screen with a game area, nav links to the Github repo, LinkedIn, and AngelList, and the About/controls link. Game controls will include a Start button at launch, with navigation and combat controls being presented on the initial start screen. Player controls can be found again by clicking the About modal. The Battery Life status will be presented at the top of the game area and will drain slowly over the course of the level. After completing a level, an interstitial story modal will appear before then launching the next level in the game area. 
 
 ![Game wireframe](https://github.com/colineckert/last-the-night/blob/main/docs/Last-the-Night-wireframe.png)
 
