@@ -11,6 +11,6 @@ JavaScipt will be used for game logic, with the `player.js` housing player movem
 
 `light.js` used to house the flashlight damage logic. `batteryState` will use `setTimeout` to update the flashlight battery status bar as time progresses. Light pulses will subtract a set amount of battery and update `batteryState` when called.
 
-`map.js` will keep track of all the objects in the game and delegates rendering of individual objects to the objects themselves, each of which will have its own #draw method. `main.js` will be responsible for rendering the game area view, as well as `Win` and `Lose` splashes, to the DOM. 
+`game.js` will keep track of all the objects in the game and delegates rendering of individual objects to the objects themselves, each of which will have its own #draw method. `main.js` will be responsible for rendering the game area view, as well as `Win` and `Lose` splashes, to the DOM. 
 
 Player and enemy characters, levels, and effects will be drawn using HTML5 Canvas, with all styling housed in `master.css`.
