@@ -1,12 +1,12 @@
 ## Implementation Timeline
 
-**Day 1:** Setup all necessary Node modules, including getting webpack up and running. Write a basic entry file and the bare bones of `main.js`, `player.js`, and `map.js`. Revisit the basics of HTML Canvas and how to draw simple objects for player and enemy characters.
+**Day 1:** Setup all necessary Node modules, including getting webpack up and running. Write a basic entry file and the bare bones of `main.js`, `player.js`, and `game.js`. Revisit the basics of HTML Canvas and how to draw simple objects for player and enemy characters.
 
 Goals for the day:
 - Finish project structure and dependencies
 - Learn enough Canvas to render a player object and game area to the browser
 
-**Day 2:** Dedicate this day to learning Canvas in greater detail. First, build out the `Player` object to connect to the `GameView` object. Then, use `map.js` to create and render at least the square game area. Build in the ability for the Player to move using WASD keys. 
+**Day 2:** Dedicate this day to learning Canvas in greater detail. First, build out the `Player` object to connect to the `GameView` object. Then, use `game.js` to create and render at least the square game area. Build in the ability for the Player to move using WASD keys. 
 
 Goals for the day:
 - Complete the `player.js` and `enemy.js` modules (constructor, update functions)
